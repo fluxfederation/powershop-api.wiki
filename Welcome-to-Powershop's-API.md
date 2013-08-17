@@ -1,3 +1,5 @@
+![Powered by Powershop](http://www.powershop.co.nz/content/developers-api/images/badge-powered-by-powershop.png)
+
 Getting up and running with our API is easy, but there are a few steps involved before you can get started:
 
 1. You'll first need to register an API key with us, just email us at: [developers@powershop.co.nz](mailto:devs@powershop.co.nz)
