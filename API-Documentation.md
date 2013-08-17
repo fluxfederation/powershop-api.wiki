@@ -48,37 +48,37 @@ error message.
 
     Returns information about the accounts and properties the currently authenticated user has access to. 
 
-[GET: /meter_readings]()
+[GET: /meter_readings](https://github.com/powershop/powershop-api/blob/master/doc/Powershop%20API%20v2.0.pdf?raw=true)
 
     Returns readings for a consumers ICP (Installation Control Point).
 
-[POST: /meter_readings]()
+[POST: /meter_readings](https://github.com/powershop/powershop-api/blob/master/doc/Powershop%20API%20v2.0.pdf?raw=true)
 
     Allows users to enter a reading for the specified ICP.
 
-[GET: /usage_data]()
+[GET: /usage_data](https://github.com/powershop/powershop-api/blob/master/doc/Powershop%20API%20v2.0.pdf?raw=true)
 
     Returns pre-calculated data about the user's usage, ready to plot on a graph. 
     It is the same data that is shown on the Powershop web site graphs.
 
-[GET: /products]()
+[GET: /products](https://github.com/powershop/powershop-api/blob/master/doc/Powershop%20API%20v2.0.pdf?raw=true)
 
     Returns the products available for purchase from the specified property, 
     and the per unit price of the products.
 
-[POST: /purchase]()
+[POST: /purchase](https://github.com/powershop/powershop-api/blob/master/doc/Powershop%20API%20v2.0.pdf?raw=true)
 
     Makes a purchase of power for the given consumer and property.
 
-[POST: /contact_us]()
+[POST: /contact_us](https://github.com/powershop/powershop-api/blob/master/doc/Powershop%20API%20v2.0.pdf?raw=true)
 
     Posts some feedback to Powershop tailored to the user.
 
-[GET: /promotions]()
+[GET: /promotions](https://github.com/powershop/powershop-api/blob/master/doc/Powershop%20API%20v2.0.pdf?raw=true)
 
     Returns all active referral promotions. The user can use one of these promotions to 
     refer Powershop to a friend.
 
-[POST: /referral]()
+[POST: /referral](https://github.com/powershop/powershop-api/blob/master/doc/Powershop%20API%20v2.0.pdf?raw=true)
 
     Allows a user to refer a friend to Powershop. 
