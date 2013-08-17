@@ -11,4 +11,4 @@ We've split this guide up into three parts:
 * Autobahn - Here be Germans
 
  
-Please take a look at the "Powershop Google Groups page":http://groups.google.com/group/powershop-developers.
+For more information and any questions checkout our google group [http://groups.google.com/group/powershop-developers](http://groups.google.com/group/powershop-developers)
