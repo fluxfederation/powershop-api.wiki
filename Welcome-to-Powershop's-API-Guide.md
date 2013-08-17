@@ -7,7 +7,7 @@ Getting up and running with our API is easy, but there are a few steps involved 
 We've split this guide up into three parts:
 
 * [Kicking the tyres](https://github.com/powershop/powershop-api/wiki/Configuration-&-Setup) - Configuration and Setup
-* Just Cruising - All the API documentation
+* [Just Cruising](https://github.com/powershop/powershop-api/wiki/API-Documentation) - All the API documentation
 * Autobahn - Here be Germans
 
  
