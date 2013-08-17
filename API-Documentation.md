@@ -44,7 +44,7 @@ error message.
 
 ### API Calls
 
-[GET: /accounts]()
+[GET: /accounts](https://github.com/powershop/powershop-api/wiki/GET:--accounts)
 
     Returns information about the accounts and properties the currently authenticated user has access to. 
 
