@@ -1,9 +1,6 @@
 ## Getting Started
 Before you can use the Powershop API, you must sign up for an API account for
-your product. Send an e-mail to api@powershop.co.nz asking for access. Please
-include your product name and the e-mail address you used to sign up to
-Powershop.
-
+your product. We are no longer offering API keys, but we may consider doing it again in the future.
 All API accounts have a controlled number of requests per hour that they may
 submit. If you feel that your application will be submitting many requests, please
 mention this to the Powershop team.
